@@ -49,7 +49,8 @@ white-space: normal;
 }
 .navbar-scroll { display:flex; flex-wrap:nowrap; gap:1rem; overflow-x:auto; white-space:nowrap; -webkit-overflow-scrolling:touch; padding:0.5rem 1rem; align-items:center; list-style:none; margin:0; }
 .navbar-scroll a { flex:0 0 auto; text-decoration:none; color:inherit; }
-.navbar-scroll a.uk-active { font-weight:bold; border-bottom:2px solid currentColor; }
+.navbar-scroll a.uk-active,
+.navbar-scroll a.sc-page-active { font-weight:bold; border-bottom:2px solid currentColor; }
   
 .navbar-logo {
 height: 40px !important;
@@ -1633,6 +1634,48 @@ body:not(.core-editor) .sc-form-section .sc-generated-form .sc-core-cta-custom:h
 }
 
 .sc-carousel-section{position:relative;overflow:hidden;}
+
+/* Showcase No Gap must opt out of CORE's normal fixed Carousel panel height.
+   Otherwise tall portrait images are clipped at the top/bottom even when the
+   image itself uses height:auto. */
+.sc-carousel-panel-section:has(.sc-carousel-showcase-nogap){
+  min-height:0!important;
+  height:auto!important;
+  max-height:none!important;
+  overflow:visible!important;
+}
+.sc-carousel-panel-section:has(.sc-carousel-showcase-nogap) > .sc-carousel-panel{
+  min-height:0!important;
+  height:auto!important;
+  max-height:none!important;
+  overflow:visible!important;
+  justify-content:flex-start!important;
+}
+.sc-carousel-panel-section:has(.sc-carousel-showcase-nogap) .sc-carousel-section,
+.sc-carousel-panel-section:has(.sc-carousel-showcase-nogap) .sc-carousel-shell{
+  min-height:0!important;
+  height:auto!important;
+  max-height:none!important;
+  overflow:visible!important;
+}
+.sc-carousel-section.sc-carousel-showcase-nogap{
+  min-height:0!important;
+  height:auto!important;
+  max-height:none!important;
+  overflow:visible!important;
+}
+.sc-carousel-section.sc-carousel-showcase-nogap .sc-carousel-shell{
+  min-height:0!important;
+  height:auto!important;
+  max-height:none!important;
+  overflow:visible!important;
+}
+.sc-carousel-section.sc-carousel-showcase-nogap [uk-slider],
+.sc-carousel-section.sc-carousel-showcase-nogap .uk-slider-container,
+.sc-carousel-section.sc-carousel-showcase-nogap .uk-slider-items{
+  overflow:visible!important;
+}
+
 .sc-carousel-section .sc-carousel-shell{padding:48px 0;}
 .sc-carousel-section .sc-carousel-title{text-align:center;margin:0 0 8px;}
 .sc-carousel-section .sc-carousel-description{text-align:center;margin:0 0 30px;}
@@ -2438,7 +2481,7 @@ body:not(.core-editor) .sc-form-section .sc-generated-form .sc-core-cta-custom:h
   font-style: normal;
   font-weight: 400;
   font-display: swap;
-  src: url(../Fonts/Trade-Winds-01.woff2) format('woff2');
+  src: url(../fonts/Trade-Winds-01.woff2) format('woff2');
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
 
