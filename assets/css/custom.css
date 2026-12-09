@@ -1578,6 +1578,39 @@ body:not(.core-editor) .sc-form-section .sc-generated-form .sc-core-cta-custom:h
   }
 }
 
+/* ============================================================
+   IMAGE / VIDEO CTA — MOBILE: NATURAL BUTTON WIDTH
+   Applies to Preview and Export
+   ============================================================ */
+
+@media (max-width:640px){
+
+  .sc-content-button-pair{
+    display:flex !important;
+    flex-direction:row !important;
+    align-items:center !important;
+    justify-content:center !important;
+    flex-wrap:wrap !important;
+    width:auto !important;
+  }
+
+  .sc-content-button-pair > *,
+  .sc-content-button-pair > .sc-lightbox-link{
+    display:inline-flex !important;
+    flex:0 0 auto !important;
+    width:auto !important;
+    max-width:100% !important;
+    align-self:center !important;
+  }
+
+  .sc-content-button-pair .sc-core-cta{
+    display:inline-flex !important;
+    width:auto !important;
+    max-width:100% !important;
+    flex:0 0 auto !important;
+  }
+}
+
 
 
 /* Rendered carousels */
@@ -2511,3 +2544,26 @@ body:not(.core-editor) .sc-form-section .sc-generated-form .sc-core-cta-custom:h
                     font-family: 'Trade Winds', sans-serif !important;
                 }
             
+
+
+/* Mobile Image / Video buttons */
+@media (max-width:640px){
+  .sc-content-button-pair{
+    display:flex!important;
+    flex-direction:row!important;
+    align-items:center!important;
+    justify-content:center!important;
+    flex-wrap:wrap!important;
+    width:auto!important;
+  }
+
+  .sc-content-button-pair > *,
+  .sc-content-button-pair > .sc-lightbox-link,
+  .sc-content-button-pair .sc-core-cta{
+    display:inline-flex!important;
+    flex:0 0 auto!important;
+    width:auto!important;
+    max-width:100%!important;
+    align-self:center!important;
+  }
+}
